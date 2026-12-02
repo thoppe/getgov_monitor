@@ -1,0 +1,122 @@
+Domain Name,Domain Type,Organization Name,Suborganization Name,City,State,Security Contact Email,modification,commit_datetime,commit_date
+ovcttac.gov,Federal - Executive,Department of Justice,Office of Justice Programs,Washington,DC,Responsible_Disclosure@usdoj.gov,deleted,2026-12-02 01:38:31+00:00,1796175511
+acwi.gov,Federal - Executive,Department of the Interior,Advisory Committee on Water Information,Reston,VA,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+acwi.gov,Federal - Executive,Department of the Interior,Advisory Committee on Water Information,Reston,VA,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+anstaskforce.gov,Federal - Executive,Department of the Interior,Aquatic Nuisance Species Task Force,Arlington,VA,soc@fws.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+anstaskforce.gov,Federal - Executive,Department of the Interior,Aquatic Nuisance Species Task Force,Arlington,VA,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+blm.gov,Federal - Executive,Department of the Interior,Bureau of Land Management,Boise,ID,blm_it_security@blm.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+blm.gov,Federal - Executive,Department of the Interior,Bureau of Land Management,Boise,ID,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+boem.gov,Federal - Executive,Department of the Interior,Minerals Management Service,Herndon,VA,bseecirc@bsee.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+boem.gov,Federal - Executive,Department of the Interior,Minerals Management Service,Herndon,VA,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+boemre.gov,Federal - Executive,Department of the Interior,,Washington,DC,bseecirc@bsee.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+boemre.gov,Federal - Executive,Department of the Interior,,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+bor.gov,Federal - Executive,Department of the Interior,Bureau of Reclamation,Denver,CO,itsecurity@usbr.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+bor.gov,Federal - Executive,Department of the Interior,Bureau of Reclamation,Denver,CO,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+bsee.gov,Federal - Executive,Department of the Interior,Minerals Management Service,Herndon,VA,bseecirc@bsee.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+bsee.gov,Federal - Executive,Department of the Interior,Minerals Management Service,Herndon,VA,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+conservation.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+conservation.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+criticalminerals.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+criticalminerals.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+cupcao.gov,Federal - Executive,Department of the Interior,Bureau of Reclamation,Denver,CO,itsecurity@usbr.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+cupcao.gov,Federal - Executive,Department of the Interior,Bureau of Reclamation,Denver,CO,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+doi.gov,Federal - Executive,Department of the Interior,,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+doi.gov,Federal - Executive,Department of the Interior,,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+earthquake.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+earthquake.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+evergladesrestoration.gov,Federal - Executive,Department of the Interior,,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+evergladesrestoration.gov,Federal - Executive,Department of the Interior,,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+everykidoutdoors.gov,Federal - Executive,Department of the Interior,National Park Service,Washington,DC,NPS_CSIRT_Team@nps.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+everykidoutdoors.gov,Federal - Executive,Department of the Interior,National Park Service,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+fgdc.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+fgdc.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+ficor.gov,Federal - Executive,Department of the Interior,National Park Service,Washington,DC,NPS_CSIRT_Team@nps.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+ficor.gov,Federal - Executive,Department of the Interior,National Park Service,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+firecode.gov,Federal - Executive,Department of the Interior,Bureau of Land Management,Boise,ID,blm_it_security@blm.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+firecode.gov,Federal - Executive,Department of the Interior,Bureau of Land Management,Boise,ID,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+fireleadership.gov,Federal - Executive,Department of the Interior,,Washington,DC,blm_it_security@blm.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+fireleadership.gov,Federal - Executive,Department of the Interior,,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+firenet.gov,Federal - Executive,Department of the Interior,National Wildfire Coordinating Group,Boise,ID,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+firenet.gov,Federal - Executive,Department of the Interior,National Wildfire Coordinating Group,Boise,ID,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+firescience.gov,Federal - Executive,Department of the Interior,Joint Fire Science Program,Boise,ID,blm_it_security@blm.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+firescience.gov,Federal - Executive,Department of the Interior,Joint Fire Science Program,Boise,ID,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+fws.gov,Federal - Executive,Department of the Interior,United States Fish and Wildlife Service,Washington,DC,soc@fws.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+fws.gov,Federal - Executive,Department of the Interior,United States Fish and Wildlife Service,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+gcmrc.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+gcmrc.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+geoplatform.gov,Federal - Executive,Department of the Interior,,Washington,DC,security@geoplatform.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+geoplatform.gov,Federal - Executive,Department of the Interior,,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+iat.gov,Federal - Executive,Department of the Interior,Office of Aviation Services,Boise,ID,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+iat.gov,Federal - Executive,Department of the Interior,Office of Aviation Services,Boise,ID,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+interior.gov,Federal - Executive,Department of the Interior,,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+interior.gov,Federal - Executive,Department of the Interior,,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+invasivespecies.gov,Federal - Executive,Department of the Interior,,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+invasivespecies.gov,Federal - Executive,Department of the Interior,,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+jem.gov,Federal - Executive,Department of the Interior,USGS-NWRC,Lafayett,LA,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+jem.gov,Federal - Executive,Department of the Interior,USGS-NWRC,Lafayett,LA,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+lacoast.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+lacoast.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+landfire.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+landfire.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+landimaging.gov,Federal - Executive,Department of the Interior,,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+landimaging.gov,Federal - Executive,Department of the Interior,,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+lcrmscp.gov,Federal - Executive,Department of the Interior,Bureau of Reclamation,Denver,CO,itsecurity@usbr.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+lcrmscp.gov,Federal - Executive,Department of the Interior,Bureau of Reclamation,Denver,CO,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+lmvsci.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+lmvsci.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+mitigationcommission.gov,Federal - Executive,Department of the Interior,Bureau of Reclamation,Denver,CO,itsecurity@usbr.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+mitigationcommission.gov,Federal - Executive,Department of the Interior,Bureau of Reclamation,Denver,CO,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+mma.gov,Federal - Executive,Department of the Interior,,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+mma.gov,Federal - Executive,Department of the Interior,,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+mms.gov,Federal - Executive,Department of the Interior,Minerals Management Service,Herndon,VA,bseecirc@bsee.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+mms.gov,Federal - Executive,Department of the Interior,Minerals Management Service,Herndon,VA,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+mrlc.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+mrlc.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+mtbs.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,security@usgs.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+mtbs.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+nationalmap.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,security@usgs.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+nationalmap.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+nbc.gov,Federal - Executive,Department of the Interior,National Business Center,Washington,DC,Kevin_Lucier@IOS.DOI.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+nbc.gov,Federal - Executive,Department of the Interior,National Business Center,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+nemi.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,security@usgs.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+nemi.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+nfpors.gov,Federal - Executive,Department of the Interior,National Fire Plan Operations & Reporting System,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+nfpors.gov,Federal - Executive,Department of the Interior,National Fire Plan Operations & Reporting System,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+nifc.gov,Federal - Executive,Department of the Interior,National Interagency Fire Center,Boise,ID,blm_it_security@blm.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+nifc.gov,Federal - Executive,Department of the Interior,National Interagency Fire Center,Boise,ID,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+nps.gov,Federal - Executive,Department of the Interior,National Park Service,Washington,DC,NPS_CSIRT_Team@nps.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+nps.gov,Federal - Executive,Department of the Interior,National Park Service,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+onhir.gov,Federal - Executive,Department of the Interior,Office of Navajo and Hopi Indian Relocation,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+onhir.gov,Federal - Executive,Department of the Interior,Office of Navajo and Hopi Indian Relocation,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+onrr.gov,Federal - Executive,Department of the Interior,Minerals Management Service,Herndon,VA,bseecirc@bsee.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+onrr.gov,Federal - Executive,Department of the Interior,Minerals Management Service,Herndon,VA,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+osmre.gov,Federal - Executive,Department of the Interior,Office of Surface Mining Reclamation and Enforcement,Washington,DC,OSM-Cyber-Security@osmre.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+osmre.gov,Federal - Executive,Department of the Interior,Office of Surface Mining Reclamation and Enforcement,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+piedrasblancas.gov,Federal - Executive,Department of the Interior,Piedras Blancas Light Station,Sacramento,CA,blm_it_security@blm.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+piedrasblancas.gov,Federal - Executive,Department of the Interior,Piedras Blancas Light Station,Sacramento,CA,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+reportband.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+reportband.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+rivers.gov,Federal - Executive,Department of the Interior,United States Fish and Wildlife Service,Washington,DC,soc@fws.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+rivers.gov,Federal - Executive,Department of the Interior,United States Fish and Wildlife Service,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+safecom.gov,Federal - Executive,Department of the Interior,Aviation Management Directorate,Boise,ID,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+safecom.gov,Federal - Executive,Department of the Interior,Aviation Management Directorate,Boise,ID,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+salmonrecovery.gov,Federal - Executive,Department of the Interior,Bureau of Reclamation,Denver,CO,itsecurity@usbr.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+salmonrecovery.gov,Federal - Executive,Department of the Interior,Bureau of Reclamation,Denver,CO,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+sciencebase.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+sciencebase.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+sierrawild.gov,Federal - Executive,Department of the Interior,National Park Service,Washington,DC,NPS_CSIRT_Team@nps.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+sierrawild.gov,Federal - Executive,Department of the Interior,National Park Service,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+usbr.gov,Federal - Executive,Department of the Interior,Bureau of Reclamation,Denver,CO,itsecurity@usbr.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+usbr.gov,Federal - Executive,Department of the Interior,Bureau of Reclamation,Denver,CO,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+usgs.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+usgs.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+utahfireinfo.gov,Federal - Executive,Department of the Interior,Bureau of Land Management,Boise,ID,blm_it_security@blm.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+utahfireinfo.gov,Federal - Executive,Department of the Interior,Bureau of Land Management,Boise,ID,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+volcano.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+volcano.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+volunteer.gov,Federal - Executive,Department of the Interior,National Park Service,Washington,DC,NPS_CSIRT_Team@nps.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+volunteer.gov,Federal - Executive,Department of the Interior,National Park Service,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+washington300.gov,Federal - Executive,Department of the Interior,,Washington,DC,security@doi.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+washington300.gov,Federal - Executive,Department of the Interior,,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
+wlci.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,security@usgs.gov,changed_old,2026-12-02 01:38:31+00:00,1796175511
+wlci.gov,Federal - Executive,Department of the Interior,United States Geological Survey,Washington,DC,doicirc@ios.doi.gov,changed_new,2026-12-02 01:38:31+00:00,1796175511
